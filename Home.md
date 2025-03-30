@@ -1,6 +1,13 @@
 Welcome to the Neoloxals-Cosmetics wiki!
 
-I would recommend going to the [recipes section](https://github.com/Neoloxal/Neoloxals-Cosmetics/wiki/Recipes)
+If you already have the pack installed I would recommend going to the [recipes section](https://github.com/Neoloxal/Neoloxals-Cosmetics/wiki/Recipes).
+
+## Cosmetics List:
+* Top hat (1.0.0)
+* Sunglasses (1.0.0)
+* Crazy Glasses (1.0.0)
+* Supporter Plushy (1.0.0)
+* Arrow Headband
 
 ## Installation Guide
 1. Go to the latest Release on the side bar.

@@ -7,7 +7,7 @@ If you already have the pack installed I would recommend going to the [recipes s
 * Sunglasses (1.0.0)
 * Crazy Glasses (1.0.0)
 * Supporter Plushy (1.0.0)
-* Arrow Headband
+* Arrow Headband (1.0.0)
 
 ## Installation Guide
 1. Go to the latest Release on the side bar.

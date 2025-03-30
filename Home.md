@@ -2,7 +2,7 @@ Welcome to the Neoloxals-Cosmetics wiki!
 
 If you already have the pack installed I would recommend going to the [recipes section](https://github.com/Neoloxal/Neoloxals-Cosmetics/wiki/Recipes).
 
-## Cosmetics List:
+## Cosmetics List
 * Top hat (1.0.0)
 * Sunglasses (1.0.0)
 * Crazy Glasses (1.0.0)
